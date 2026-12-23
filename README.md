@@ -74,7 +74,7 @@ systemd does not know about the virtual environment, which is why it needs the f
 Copy the three files into `~/.config/systemd/user/` and start the timer:
 
 ```
-mkdir -p ~/.config/systemd/user
+mkdir -p ~/.config/systemd/user 
 cp systemd/hn* ~/.config/systemd/user/
 systemctl --user daemon-reload
 systemctl --user enable --now hn-collect.timer
